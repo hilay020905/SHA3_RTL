@@ -1,6 +1,6 @@
 # 🔐 SHA3_RTL
 
-RTL implementation of the SHA-3 (Keccak) cryptographic hash function in Verilog, with single-cycle and multi-cycle architectures.
+RTL implementation of the SHA-3 (Keccak) cryptographic hash function in System-Verilog, with single-cycle and multi-cycle architectures.
 
 ## 📂 Designs
 
