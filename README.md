@@ -11,4 +11,4 @@ RTL implementation of the SHA-3 (Keccak) cryptographic hash function in System-V
 
 ## 👤 Author
 
-**Hilay Patel**: [Portfolio](https://hilay020905.github.io) · [GitHub](https://github.com/hilay020905)
+**Hilay Patel**: [GitHub](https://github.com/hilay020905)
