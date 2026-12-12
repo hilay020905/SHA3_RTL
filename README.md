@@ -7,7 +7,7 @@ RTL implementation of the SHA-3 (Keccak) cryptographic hash function in System-V
 | Architecture | Description | Link |
 |---|---|---|
 | **Single-Cycle** | Each Keccak-f round computed in one clock cycle | [Open](https://github.com/hilay020905/SHA3_RTL/tree/main/single_cycle) |
-| **Multi-Cycle** | Keccak-f rounds computed iteratively over multiple clock cycles | [Open](https://github.com/hilay020905/SHA3_RTL/tree/main/multi_cycle) |
+| **Multi-Cycle** | Keccak-f rounds computed iteratively over multiple clock cycles | [Open](https://github.com/hilay020905/SHA3_RTL/tree/main/SHA3_MULTI_CYCLE) |
 
 ## 👤 Author
 
