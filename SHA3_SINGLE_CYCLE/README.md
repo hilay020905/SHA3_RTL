@@ -2,7 +2,7 @@
 
 This document describes the SHA-3 / Keccak hardware accelerator integrated into the Ibex RISC-V pipeline as a custom instruction-set extension (ISE), and the FPGA implementation results from the CW305 (Artix-7 `xc7a100tftg256-2`) Vivado 2024.2 build.
 
-![Result](SHA3_SINGLE_CYCLE/IMAGES/FIG1.png)
+![Result](IMAGES/FIG1.png)
 
 The RISC-V core itself is unmodified Ibex apart from the decode hooks needed to route `CUSTOM_0` instructions to the accelerator.
 
